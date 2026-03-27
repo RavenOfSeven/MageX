@@ -1,0 +1,11 @@
+## Interface: 11200
+## Title: M|CFF0050FFa|CFF0080FFge|CFF00B0FFX 🐢🐢🐢
+## Author: D.C.M-Gaming
+## Notes: Toolbox for mages + XsorLib ⚪
+## SavedVariables: MXConfig, MXReagent
+## Version: 1.18.1
+## Dependencies:
+MageX.xml
+MageXOptions.xml
+MageXRgtOptions.xml
+XsorLib.xml
